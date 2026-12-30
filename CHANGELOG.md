@@ -4,7 +4,17 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-22)
+## Unreleased (2026-12-30)
+
+<section class="features">
+
+### Features
+
+-   [`9acc079`](https://github.com/stdlib-js/stdlib/commit/9acc07999ecc626e7139cd064b92c4f126349d63) - add float16 dtype support to `ndarray/base/broadcast-scalar` [(#15335)](https://github.com/stdlib-js/stdlib/pull/15335)
+
+</section>
+
+<!-- /.features -->
 
 <section class="commits">
 
@@ -12,6 +22,7 @@
 
 <details>
 
+-   [`9acc079`](https://github.com/stdlib-js/stdlib/commit/9acc07999ecc626e7139cd064b92c4f126349d63) - **feat:** add float16 dtype support to `ndarray/base/broadcast-scalar` [(#15335)](https://github.com/stdlib-js/stdlib/pull/15335) _(by Samarth Kolarkar)_
 -   [`ad8f9b5`](https://github.com/stdlib-js/stdlib/commit/ad8f9b59d9838fadeac1c3a7d53a5c6cfcf11365) - **bench:** refactor to use string interpolation in `ndarray/base` [(#11431)](https://github.com/stdlib-js/stdlib/pull/11431) _(by Karan Anand)_
 -   [`e64ea31`](https://github.com/stdlib-js/stdlib/commit/e64ea3136aa617d66672f768f280a2023db457fc) - **docs:** improve doctests for complex number typed arrays in `ndarray/base/broadcast-scalar` [(#12048)](https://github.com/stdlib-js/stdlib/pull/12048) _(by Karan Anand, Athan Reines)_
 
@@ -25,10 +36,11 @@
 
 ### Contributors
 
-A total of 2 people contributed to this release. Thank you to the following contributors:
+A total of 3 people contributed to this release. Thank you to the following contributors:
 
 -   Athan Reines
 -   Karan Anand
+-   Samarth Kolarkar
 
 </section>
 
